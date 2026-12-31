@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# YOLO / ML datasets, weights, and training outputs
+datasets/
+runs/
+*.pt
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+
+# Jupyter & secrets
+.ipynb_checkpoints/
+.env
