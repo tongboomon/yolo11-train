@@ -1,0 +1,13 @@
+train: ./train/images
+val: ./valid/images
+test: ./test/images
+
+nc: 9
+names: ['Boat', 'Buoy', 'Canoe', 'Ferry', 'Kanoe', 'Sailing Boat', 'Ship', 'Tugboat', 'Yacht']
+
+roboflow:
+  workspace: lasersan
+  project: ship-nihl2
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/lasersan/ship-nihl2/dataset/2

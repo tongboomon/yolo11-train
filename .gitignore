@@ -21,3 +21,7 @@ runs/
 # Jupyter & secrets
 .ipynb_checkpoints/
 .env
+
+# OS & Ultralytics cache files
+.DS_Store
+*.cache
